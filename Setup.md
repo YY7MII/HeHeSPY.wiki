@@ -1,5 +1,3 @@
-# Welcome to the HeHeSPY wiki!
-
 in here will be some information on how to set the servers up
 
 ## installing the required packages
