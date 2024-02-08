@@ -1,1 +1,1 @@
-Welcome to the HeHeSPY wiki!
+# Welcome to the HeHeSPY wiki!
